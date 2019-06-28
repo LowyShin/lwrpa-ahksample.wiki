@@ -1,4 +1,4 @@
 * include
 ```ahk
-#Include hoge.ahk
+#Include LowyFunc.ahk
 ```
